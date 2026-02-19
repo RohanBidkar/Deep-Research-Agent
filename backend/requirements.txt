@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+deepagents
+langchain
+langchain-groq
+langgraph
+langchain-community
+tavily-python
+reportlab
+deepagents
